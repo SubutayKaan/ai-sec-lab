@@ -1,0 +1,9 @@
+10.0.0.5 POST /login 401
+10.0.0.8 GET /home 200
+10.0.0.5 POST /login 401
+10.0.0.9 GET /admin 403
+10.0.0.5 POST /login 200
+hatali satir bu
+10.0.0.7 POST /login 401
+10.0.0.7 POST /login 200
+bu satir da bozuk
