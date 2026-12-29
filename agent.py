@@ -30,9 +30,9 @@ def read_note(filename):
 
 
 def ask(messages):
-    body = json.dumps({"model": MODEL, "messages": messages, "tools": TOOLS, "stream": False}).encode()
+    body = json.dumps({"model": MODEL, "messages": messages, "tools": TOOLS, "stream": False, "options": {"num_predict": 500}}).encode()
     req = urllib.request.Request(URL, data=body, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req) as r:
+    with urllib.request.urlopen(req, timeout=120) as r:
         return json.load(r)["message"]
 
 

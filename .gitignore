@@ -1,3 +1,5 @@
 __pycache__/
 fails.txt
 .DS_Store
+outbox.log
+sonuc_*.txt
